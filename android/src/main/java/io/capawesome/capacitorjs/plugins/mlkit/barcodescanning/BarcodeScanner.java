@@ -502,6 +502,7 @@ public class BarcodeScanner implements ImageAnalysis.Analyzer {
         plugin.getBridge().getWebView().setBackgroundColor(Color.WHITE);
     }
 
+    // Modified SDK: Pass image to listner
     private void handleScannedBarcode(Barcode barcode, Point imageSize, String scannedImage, String qrImage) {
         plugin.notifyBarcodeScannedListener(barcode, imageSize, scannedImage, qrImage);
     }
